@@ -1,0 +1,1 @@
+Developed a basic interactive webpage using HTML, CSS, and JavaScript as part of my internship at ApexPlanet Software Pvt. Ltd. This project helped me understand the structure, styling, and interactivity of web elements, strengthening my foundation in front-end development.
